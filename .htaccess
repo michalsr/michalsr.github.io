@@ -1,0 +1,5 @@
+# Permanently redirect the legacy Illinois site to the canonical GitHub Pages site.
+# Honored by Apache on *.web.illinois.edu; GitHub Pages ignores .htaccess, so this
+# file has no effect there.
+RewriteEngine On
+RewriteRule ^(.*)$ https://michalsr.github.io/$1 [R=301,L]
